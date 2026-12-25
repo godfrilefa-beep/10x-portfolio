@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lefa Rampai: Founders Associate Intern portfolio</title>
+<meta name="claude:search" content="A portfolio for Lefa Rampai, applying to be a Founders Associate Intern at 10x Value Partners. Midnight navy page with a dotted world map linking Bloemfontein and Berlin, four work columns and a first-month plan.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#03022b;--blue:#0a1260;--ivory:#f4f2ec;--mist:#b9bbd6;--gold:#e9c46a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--navy);color:var(--ivory);font:400 16px/1.7 Montserrat,"Segoe UI",sans-serif}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding-top:32px}
+.logo{border:1px solid var(--ivory);outline:1px solid var(--ivory);outline-offset:-5px;padding:16px 28px;font-weight:700}
+nav{display:flex;gap:28px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding-top:72px;padding-bottom:88px}
+h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.2;letter-spacing:-.02em}
+h1 span{display:block;font-weight:300}
+.hero p{margin-top:24px;color:var(--mist);max-width:52ch}
+svg.map{width:100%;height:auto}
+h2{font-size:2.2rem;line-height:1.2;margin-bottom:28px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--mist)}
+.col{background:none;border:0;border-right:1px solid var(--mist);color:inherit;font:inherit;text-align:left;padding:44px 28px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;gap:16px}
+.col:last-child{border:0}.col:hover{background:var(--blue)}
+.col[aria-pressed=true]{background:var(--ivory);color:var(--navy)}
+.col svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.5}
+.col b{font-size:1.15rem;line-height:1.35}
+#detail{padding-top:40px;padding-bottom:88px;min-height:260px}
+#detail h3{font-size:1.4rem;margin-bottom:12px}#detail li{margin-bottom:8px;max-width:70ch}ul{padding-left:20px}
+.light{background:linear-gradient(var(--navy),var(--blue) 70px,var(--ivory) 260px);color:var(--navy);padding:280px 0 80px}
+.plan{display:grid;grid-template-columns:140px 1fr;gap:12px 24px;border-top:1px solid var(--navy);padding:22px 0}
+.light>.w>p{max-width:65ch;margin-bottom:32px}
+footer{padding-top:72px;padding-bottom:72px}
+.btn{display:inline-block;border:1px solid var(--ivory);padding:12px 24px;margin:12px 12px 0 0;text-decoration:none}.btn:hover{background:var(--ivory);color:var(--navy)}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:48px}.cols{grid-template-columns:1fr 1fr}.col{border-bottom:1px solid var(--mist);padding:28px 18px}.plan{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="w"><div class="logo">Lefa Rampai</div><nav><a href="#work">Work</a><a href="#plan">First month</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="w hero">
+<div>
+<h1>A vague brief in,<span>finished work out.</span></h1>
+<p>I’m Lefa, founder of Lefa B. Creative Studio in Bloemfontein. I turn raw ideas into researched concepts, persuasive words and working pages, and I want to learn company building beside Christian Schroeder as your Founders Associate Intern.</p>
+</div>
+<svg class="map" id="map" viewBox="0 0 360 180" role="img" aria-label="Dotted world map with a line from Bloemfontein to Berlin"></svg>
+</section>
+<section id="work">
+<div class="w"><h2>What I’ve been building</h2></div>
+<div class="cols" id="cols"></div>
+<div class="w" id="detail" aria-live="polite"></div>
+</section>
+<section class="light" id="plan"><div class="w">
+<h2>How I’d spend my first month</h2>
+<p>A proposal, ready to be reshaped around your priorities.</p>
+<div class="plan"><b>Week 1</b><span>Learn the portfolio, shadow the workflows and list every task that has cost an hour of human time twice.</span></div>
+<div class="plan"><b>Week 2</b><span>Take one idea from the incubation pipeline and research its market, customers and competitors.</span></div>
+<div class="plan"><b>Week 3</b><span>Draft positioning and a first financial model, then prepare customer conversations.</span></div>
+<div class="plan"><b>Week 4</b><span>Deliver a clear recommendation with the reasoning attached: build, reshape or drop.</span></div>
+</div></section>
+</main>
+<footer class="w" id="contact">
+<h2>Let’s build the next one</h2>
+<p>Remote from South Africa, with a working day that overlaps closely with Berlin.</p>
+<a class="btn" href="mailto:godfrilefa@gmail.com">Email Lefa</a><a class="btn" href="https://github.com/godfrilefa-beep" target="_blank" rel="noopener">View GitHub</a>
+</footer>
+<script>
+// rough continent outlines as [lon,lat]
+const L=[[[-168,66],[-130,70],[-80,72],[-55,52],[-75,38],[-81,25],[-97,26],[-87,15],[-78,8],[-105,20],[-125,40],[-135,58]],
+[[-80,10],[-60,10],[-35,-6],[-48,-28],[-68,-55],[-75,-45],[-70,-18],[-81,-4]],
+[[-55,60],[-20,70],[-20,82],[-60,82]],
+[[-17,15],[-10,35],[10,37],[32,31],[43,12],[51,11],[40,-5],[35,-25],[20,-35],[12,-17],[9,4],[-8,5]],
+[[-10,36],[-9,44],[2,51],[8,58],[25,71],[70,73],[130,73],[180,68],[160,60],[140,50],[122,40],[120,22],[105,10],[100,2],[92,22],[80,8],[72,20],[58,25],[43,13],[35,30],[27,37],[12,38]],
+[[114,-22],[130,-12],[142,-11],[153,-28],[147,-39],[131,-32],[115,-34]]];
+const inside=(x,y,p)=>p.reduce((c,[a,b],i)=>{const [d,e]=p[(i+1)%p.length];return (b>y)!=(e>y)&&x<(d-a)*(y-b)/(e-b)+a?!c:c},false);
+let s='';
+for(let y=80;y>-58;y-=3.6)for(let x=-176;x<180;x+=3.6)if(L.some(p=>inside(x,y,p)))s+=`<circle cx="${x+180}" cy="${90-y}" r=".9" fill="#8f93bd"/>`;
+s+='<path d="M206 119Q170 80 193 38" fill="none" stroke="#e9c46a" stroke-width="1.4" stroke-dasharray="4 3"/>';
+for(const [x,y,n] of [[206,119,'Bloemfontein'],[193,38,'Berlin']])s+=`<circle cx="${x}" cy="${y}" r="3" fill="#e9c46a"/><text x="${x+7}" y="${y+3}" fill="#fff" font-size="8" font-weight="700">${n}</text>`;
+document.getElementById('map').innerHTML=s;
+const W=[
+['Venture concepts','M12 30h12M14 36h8M18 4a10 10 0 0 0-6 18v4h12v-4a10 10 0 0 0-6-18',['NeutraCash Technologies: a cash-in-transit security technology concept, developed in detail with investor proposals.','An AI influencer content business concept for Fiverr.','Digital product ideas for Etsy, including senior dog care trackers and music teacher templates.']],
+['AI-assisted content','M4 36h34M6 30C20 28 30 18 36 4v32',['A repeatable pipeline: long-form sourced research, then NotebookLM host guidance, then TikTok captions.','MindContinent: a faceless YouTube channel concept using NotebookLM-generated audio.','This portfolio page, built with Claude’s help.']],
+['Words that position','M6 36l3-10L28 7l7 7-19 19zM24 11l7 7',['Self-directed rewrites for Grammarly.','A Notion enterprise landing page mockup.','Copywriting training through Skillshare.']],
+['Founder support','M6 14h30v22H6zM15 14V7h12v7M6 24h30',['Personal Assistant / Executive Secretary certificate, Oxbridge Academy.','HR Management N4 to N6, Oxbridge Academy.','Recently learned Google Workspace, Slack and Trello.']]];
+const c=document.getElementById('cols'),d=document.getElementById('detail');
+function show(i){[...c.children].forEach((b,j)=>b.setAttribute('aria-pressed',i==j));d.innerHTML=`<h3>${W[i][0]}</h3><ul>${W[i][2].map(t=>`<li>${t}</li>`).join('')}</ul>`}
+W.forEach(([n,path],i)=>{const b=document.createElement('button');b.className='col';b.innerHTML=`<svg viewBox="0 0 42 42" aria-hidden="true"><path d="${path}"/></svg><b>${n}</b>`;b.onclick=()=>show(i);c.append(b)});
+show(0);
+</script>
+</body>
+</html>
